@@ -3,7 +3,6 @@
 Domain-independent mathematics, numerics, general physics, and constants shared by
 the other Cesium Lab repositories.
 
-Has `core` as a dependency.
 
 ```
 python/src/cesium/core/
