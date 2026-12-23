@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from cesium.math.integrators import rk4_func
+from cesium.core.math.integrators import rk4_func
 
 #################################################################
 #               Constant

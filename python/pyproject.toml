@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cesium-core"
+version = "0.1.0"
+description = "Domain-independent math, numerics, physics, and constants for Cesium Lab"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff==0.17.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cesium.core", "cesium.core.*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not slow'"
+markers = [
+    "slow: long-running fixed-step integration tests",
+]
+
+[tool.ruff.lint]
+extend-select = ["I", "F403", "RUF022"]
+ignore = ["E741", "RUF013", "B008"]

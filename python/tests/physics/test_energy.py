@@ -1,12 +1,13 @@
 import numpy as np
 import pytest
 
-from cesium.physics.energy import (
+from cesium.core.physics.energy import (
     calc_kinetic_energy,
     calc_potential_energy,
     calc_total_energy,
 )
-from cesium.world import MU_EARTH
+
+MU_EARTH = 3.986004418e14  # [m3/s2], as in gnc world/constants.py
 
 
 def test_PE_values_of_0():

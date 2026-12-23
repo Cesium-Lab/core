@@ -1,7 +1,7 @@
 import numpy as np
 
-import cesium.math.quaternion as Q
-from cesium.math.quaternion import DEG_TO_RAD
+import cesium.core.math.quaternion as Q
+from cesium.core.math.quaternion import DEG_TO_RAD
 
 
 def test_conjugate():

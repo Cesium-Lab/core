@@ -1,10 +1,11 @@
 import numpy as np
 import pytest
 
-from cesium.math.integrators import rk4_func
-from cesium.physics.energy import calc_total_energy
-from cesium.physics.rigid_body import rigid_body_derivative
-from cesium.world import MU_EARTH
+from cesium.core.math.integrators import rk4_func
+from cesium.core.physics.energy import calc_total_energy
+from cesium.core.physics.rigid_body import rigid_body_derivative
+
+MU_EARTH = 3.986004418e14  # [m3/s2], as in gnc world/constants.py
 
 
 def propagate(dt: float, tmax: float, state0: np.ndarray, params: dict):
