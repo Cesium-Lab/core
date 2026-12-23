@@ -1,10 +1,9 @@
 # Core
 
 Domain-independent mathematics, numerics, general physics, and constants shared by
-the other Cesium Lab repositories. `core` is a leaf: it never imports another
-Cesium domain (gnc, sim, senses, ...).
+the other Cesium Lab repositories.
 
-## Python: `cesium-core` → `cesium.core`
+Has `core` as a dependency.
 
 ```
 python/src/cesium/core/
@@ -14,13 +13,7 @@ python/src/cesium/core/
 docs/math/            theory notes
 ```
 
-`cesium` is a PEP 420 namespace package; there is no `cesium/__init__.py`.
-
 ```sh
 python -m pip install -e "./core/python[dev]"
 python -m pytest core/python
 ```
-
-Migrated from `Cesium-Lab/gnc` (`py-gnc/cesium/...`) with history preserved.
-Astro-specific pieces (Julian dates and time systems, Earth-defaulted gravity and
-dynamics, orbital plotting) stay in gnc.
